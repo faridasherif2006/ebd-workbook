@@ -4,12 +4,14 @@ body {
   font-family: Arial, sans-serif;
   color: #333333;
   background-color: #f4f6f9;
+  margin: 0;
 }
 
 /* Center the page */
 .page {
   max-width: 1000px;
   margin: 0 auto;
+  padding: 20px;
 }
 
 /* Header */
@@ -18,12 +20,15 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
 }
 
 /* Navigation links */
 nav a {
   color: #315b85;
   text-decoration: none;
+  margin-left: 15px;
 }
 
 /* Card list */
