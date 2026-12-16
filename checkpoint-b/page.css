@@ -1,0 +1,15 @@
+/* Checkpoint B — your styling. Build it to checkpoint-b/spec.md. */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+.product {
+  padding: 12px;
+  color: #222222;
+  background-color: #ffffff;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
